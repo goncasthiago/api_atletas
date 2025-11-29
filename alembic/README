@@ -1,0 +1,7 @@
+Generic single-database configuration.
+
+## Comandos Alembic
+
+alembic revision --autogenerate -m "ajustes no AtletaModel e FK de categorias"
+alembic upgrade head
+
